@@ -1,0 +1,61 @@
+{
+  "session_id": "35bee4b69f23403c91108a5e8156e1de",
+  "scenario_id": "S10",
+  "profile": [
+    90,
+    40,
+    "burst",
+    "constant"
+  ],
+  "seconds": 15,
+  "warmup": 2,
+  "seed": 7107,
+  "started_utc": "2026-12-30T10:51:52.082847+00:00",
+  "port": "COM4",
+  "baud": 115200,
+  "records": 300,
+  "misses": 31,
+  "invalid_cpu": 0,
+  "bad_lines": 0,
+  "complete": true,
+  "shift_ms": 9,
+  "monitor_enabled": 1,
+  "protocol": 2,
+  "device": {
+    "session_id": "35bee4b69f23403c91108a5e8156e1de",
+    "scenario_id": "S10",
+    "period_us": 50000,
+    "deadline_us": 25000,
+    "iterations": 99087,
+    "calibration_us": 5000,
+    "epoch_us": 374883999,
+    "firmware": "0.2.0",
+    "idf": "v5.3.3-dirty",
+    "frame_us": 40000,
+    "monitor_ms": 50,
+    "monitor_enabled": 1,
+    "command_crc": "0272a7f3",
+    "elf_prefix": "21fa81bb",
+    "shift_ms": 9,
+    "sample_lead_us": 2000
+  },
+  "expected": 300,
+  "cpu_interval": [
+    {
+      "start_us": 376882829,
+      "end_us": 391882841,
+      "idle_us": 9719042
+    },
+    {
+      "start_us": 376882844,
+      "end_us": 391882858,
+      "idle_us": 9126086
+    }
+  ],
+  "device_count": 300,
+  "lost_releases": 0,
+  "queue_drops": 0,
+  "tx_errors": 0,
+  "ended_utc": "2026-12-30T10:52:09.236156+00:00",
+  "missing": 0
+}

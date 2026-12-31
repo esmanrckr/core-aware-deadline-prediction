@@ -1,0 +1,22 @@
+{
+  "seconds": 30,
+  "warmup": 3,
+  "seed": 602,
+  "cooldown": 3,
+  "pilot": ["S00", "S02", "S03", "S04", "S05", "S06", "S07", "S08", "S10", "S11"],
+  "scenarios": {
+    "S00": [0, 0, "constant", "constant"],
+    "S01": [20, 20, "constant", "constant"],
+    "S02": [50, 50, "constant", "constant"],
+    "S03": [80, 20, "constant", "constant"],
+    "S04": [20, 80, "constant", "constant"],
+    "S05": [70, 70, "constant", "constant"],
+    "S06": [90, 90, "constant", "constant"],
+    "S07": [90, 40, "ramp", "constant"],
+    "S08": [40, 90, "constant", "ramp"],
+    "S09": [85, 75, "periodic", "step"],
+    "S10": [90, 40, "burst", "constant"],
+    "S11": [40, 90, "constant", "burst"],
+    "S12": [90, 90, "random", "random"]
+  }
+}

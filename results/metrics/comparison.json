@@ -1,0 +1,10 @@
+{
+  "test": {
+    "recall_gap": 0.010221465076660996,
+    "relative_fpr_reduction": -0.16908212560386474
+  },
+  "unseen": {
+    "recall_gap": 0.1394557823129252,
+    "relative_fpr_reduction": null
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "seconds": 15, "warmup": 2, "cooldown": 1, "shift_ms": 9,
+  "elf_prefix": "21fa81bb", "order_seed": 2718,
+  "train": [7101, 7104, 7105, 7107, 7109],
+  "validation": [7102], "test": [7106],
+  "profiles": ["S00","S02","S03","S04","S05","S06","S07","S08","S10","S11"],
+  "unseen": [8201,8202,8203], "held_profiles": ["S09","S12"],
+  "max_total_spread_pp": 2.0
+}

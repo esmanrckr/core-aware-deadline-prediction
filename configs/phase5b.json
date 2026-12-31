@@ -1,0 +1,11 @@
+{
+  "seconds": 8,
+  "warmup": 2,
+  "cooldown": 1,
+  "seeds": [602, 603],
+  "shift_ms": 9,
+  "fixed_on": ["S00", "S02", "S03", "S04"],
+  "fixed_off": ["S00", "S02", "S03"],
+  "variable_on": ["S02", "S03", "S04"],
+  "stress": ["S06", "S07", "S10"]
+}

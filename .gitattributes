@@ -1,0 +1,7 @@
+# Preserve recorded checksums across checkouts.
+data/** -text
+models/** -text
+results/** -text
+python/** -text
+configs/** -text
+*.docx binary

@@ -1,0 +1,2 @@
+# Pilot ve UART veri toplama
+pyserial==3.5

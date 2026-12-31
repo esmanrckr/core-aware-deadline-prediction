@@ -1,0 +1,127 @@
+{
+  "config": {
+    "seed": 602,
+    "threads": 4,
+    "batch": 256,
+    "epochs": 35,
+    "patience": 6,
+    "target_recall": 0.85,
+    "recall_tolerance": 0.03,
+    "common_start": 50,
+    "test": [
+      9301,
+      9302,
+      9303
+    ],
+    "unseen": [
+      9401,
+      9402,
+      9403
+    ],
+    "order_seed": 8128,
+    "fields": [
+      "length",
+      "hidden",
+      "dropout",
+      "lr",
+      "class_exponent",
+      "gamma",
+      "attention",
+      "derived",
+      "phase"
+    ],
+    "trials": [
+      [
+        30,
+        64,
+        0.2,
+        0.001,
+        1,
+        0,
+        false,
+        false,
+        false
+      ],
+      [
+        10,
+        32,
+        0.1,
+        0.003,
+        0,
+        0,
+        false,
+        true,
+        false
+      ],
+      [
+        20,
+        64,
+        0.2,
+        0.002,
+        0.5,
+        0,
+        false,
+        true,
+        false
+      ],
+      [
+        30,
+        64,
+        0.3,
+        0.001,
+        0.5,
+        2,
+        true,
+        true,
+        false
+      ],
+      [
+        10,
+        64,
+        0.2,
+        0.002,
+        0.5,
+        0,
+        false,
+        true,
+        true
+      ],
+      [
+        20,
+        32,
+        0.1,
+        0.003,
+        0,
+        0,
+        true,
+        true,
+        true
+      ],
+      [
+        30,
+        128,
+        0.4,
+        0.001,
+        0.5,
+        2,
+        true,
+        true,
+        true
+      ],
+      [
+        50,
+        32,
+        0.2,
+        0.001,
+        1,
+        0,
+        false,
+        true,
+        true
+      ]
+    ]
+  },
+  "plan": "d002412d854cf4764fc9e0c2da2dcb6397be214fe53e076bff0a7f586b87a829",
+  "code": "47d6434241736944fc99022b2c62c82b8845c5ac91859b23d5b80b23c1373ef0",
+  "torch": "2.7.1+cpu"
+}

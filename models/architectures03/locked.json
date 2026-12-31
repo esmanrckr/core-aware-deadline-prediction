@@ -1,0 +1,336 @@
+{
+  "runs": {
+    "LSTM_core_original": {
+      "kind": "LSTM",
+      "name": "core",
+      "extra": false,
+      "columns": [
+        "response_time_us",
+        "start_delay_us",
+        "jitter_us",
+        "deadline_margin_us",
+        "cpu0_usage_percent",
+        "cpu1_usage_percent"
+      ],
+      "mean": [
+        16822.486784069795,
+        6266.228415057759,
+        -4.568325389773003,
+        8177.513215930205,
+        54.331382473332305,
+        45.36344709798943
+      ],
+      "sd": [
+        16756.199223069314,
+        8951.232111399697,
+        9817.581306795288,
+        16756.199223069314,
+        28.726351051475707,
+        28.686958608749656
+      ],
+      "cuts": {
+        "f1": 0.5688490867614746,
+        "matched": 0.34726786613464355
+      },
+      "epoch": 8,
+      "val_f1": 0.7738317757009345,
+      "n": 12379,
+      "params": 13601,
+      "sha": "33dc449a04d0ffb0e430cbfb4eb9ebe86b098e0d19430b46d9ea1e02faaa0775"
+    },
+    "LSTM_timing": {
+      "kind": "LSTM",
+      "name": "timing",
+      "extra": true,
+      "columns": [
+        "response_time_us",
+        "start_delay_us",
+        "jitter_us",
+        "deadline_margin_us"
+      ],
+      "mean": [
+        16631.510262351447,
+        6303.184572838029,
+        -3.590171163764108,
+        8368.489737648553
+      ],
+      "sd": [
+        16375.579101286094,
+        8945.943194436823,
+        9892.34510334799,
+        16375.579101286094
+      ],
+      "cuts": {
+        "f1": 0.579531729221344,
+        "matched": 0.419749915599823
+      },
+      "epoch": 10,
+      "val_f1": 0.767097966728281,
+      "n": 13379,
+      "params": 13345,
+      "sha": "eef9fae5ee6335717e4d2ee89fa6a3a810edca8e2655945552bc77087018db3a"
+    },
+    "LSTM_total": {
+      "kind": "LSTM",
+      "name": "total",
+      "extra": true,
+      "columns": [
+        "response_time_us",
+        "start_delay_us",
+        "jitter_us",
+        "deadline_margin_us",
+        "total_cpu_usage_percent"
+      ],
+      "mean": [
+        16631.510262351447,
+        6303.184572838029,
+        -3.590171163764108,
+        8368.489737648553,
+        49.73750831745996
+      ],
+      "sd": [
+        16375.579101286094,
+        8945.943194436823,
+        9892.34510334799,
+        16375.579101286094,
+        23.363440650727153
+      ],
+      "cuts": {
+        "f1": 0.49093589186668396,
+        "matched": 0.4058474898338318
+      },
+      "epoch": 9,
+      "val_f1": 0.7720524017467248,
+      "n": 13379,
+      "params": 13473,
+      "sha": "831c7faa946bf05ad98b299800cf3eefda3f0da6a67c5270a155267b0f2c3efc"
+    },
+    "LSTM_core": {
+      "kind": "LSTM",
+      "name": "core",
+      "extra": true,
+      "columns": [
+        "response_time_us",
+        "start_delay_us",
+        "jitter_us",
+        "deadline_margin_us",
+        "cpu0_usage_percent",
+        "cpu1_usage_percent"
+      ],
+      "mean": [
+        16631.510262351447,
+        6303.184572838029,
+        -3.590171163764108,
+        8368.489737648553,
+        54.653605335177005,
+        44.821411291755396
+      ],
+      "sd": [
+        16375.579101286094,
+        8945.943194436823,
+        9892.34510334799,
+        16375.579101286094,
+        28.539072507380098,
+        28.319005023219432
+      ],
+      "cuts": {
+        "f1": 0.5090574622154236,
+        "matched": 0.36232706904411316
+      },
+      "epoch": 6,
+      "val_f1": 0.7657657657657657,
+      "n": 13379,
+      "params": 13601,
+      "sha": "cdc0a1f6d18beb8d19f48f24667d251052e3942a0f72e598533fe6ce13c77f80"
+    },
+    "GRU_core": {
+      "kind": "GRU",
+      "name": "core",
+      "extra": true,
+      "columns": [
+        "response_time_us",
+        "start_delay_us",
+        "jitter_us",
+        "deadline_margin_us",
+        "cpu0_usage_percent",
+        "cpu1_usage_percent"
+      ],
+      "mean": [
+        16631.510262351447,
+        6303.184572838029,
+        -3.590171163764108,
+        8368.489737648553,
+        54.653605335177005,
+        44.821411291755396
+      ],
+      "sd": [
+        16375.579101286094,
+        8945.943194436823,
+        9892.34510334799,
+        16375.579101286094,
+        28.539072507380098,
+        28.319005023219432
+      ],
+      "cuts": {
+        "f1": 0.6301206350326538,
+        "matched": 0.409580796957016
+      },
+      "epoch": 10,
+      "val_f1": 0.7750247770069376,
+      "n": 13379,
+      "params": 10209,
+      "sha": "a295e8db9d6629174171b6f15768b10a13bc9d4838a6be1ff9fa6906595cf88f"
+    },
+    "CNN_core": {
+      "kind": "CNN",
+      "name": "core",
+      "extra": true,
+      "columns": [
+        "response_time_us",
+        "start_delay_us",
+        "jitter_us",
+        "deadline_margin_us",
+        "cpu0_usage_percent",
+        "cpu1_usage_percent"
+      ],
+      "mean": [
+        16631.510262351447,
+        6303.184572838029,
+        -3.590171163764108,
+        8368.489737648553,
+        54.653605335177005,
+        44.821411291755396
+      ],
+      "sd": [
+        16375.579101286094,
+        8945.943194436823,
+        9892.34510334799,
+        16375.579101286094,
+        28.539072507380098,
+        28.319005023219432
+      ],
+      "cuts": {
+        "f1": 0.48555582761764526,
+        "matched": 0.2535989582538605
+      },
+      "epoch": 10,
+      "val_f1": 0.7171314741035857,
+      "n": 13379,
+      "params": 3745,
+      "sha": "d04ef4515724c109bc975ba29e971ee65764ae76d1cfde808fcd55ee2db3aafe"
+    },
+    "CNN-LSTM_core": {
+      "kind": "CNN-LSTM",
+      "name": "core",
+      "extra": true,
+      "columns": [
+        "response_time_us",
+        "start_delay_us",
+        "jitter_us",
+        "deadline_margin_us",
+        "cpu0_usage_percent",
+        "cpu1_usage_percent"
+      ],
+      "mean": [
+        16631.510262351447,
+        6303.184572838029,
+        -3.590171163764108,
+        8368.489737648553,
+        54.653605335177005,
+        44.821411291755396
+      ],
+      "sd": [
+        16375.579101286094,
+        8945.943194436823,
+        9892.34510334799,
+        16375.579101286094,
+        28.539072507380098,
+        28.319005023219432
+      ],
+      "cuts": {
+        "f1": 0.587372362613678,
+        "matched": 0.3900579512119293
+      },
+      "epoch": 5,
+      "val_f1": 0.7796296296296297,
+      "n": 13379,
+      "params": 20641,
+      "sha": "ba0c8701ab0acb7bc92934b7685f1b5072275c75f0cf71f0621e7244971d5538"
+    }
+  },
+  "selected": "CNN-LSTM_core",
+  "sessions": [
+    "8365a108dcd04ecc9a158dc948340ecf",
+    "d696ee30a7014547a2f9f156bd33ccea",
+    "607384e1de8a479ba34febba466c9d4e",
+    "2ec7cab0929a421bb3d2cc199db76459",
+    "7cbcaaf719b64f1d87345c4b88c5b59d",
+    "0a3b6c4b3a5a452d93688d1f78b6959c",
+    "c0584ff43fc3434b8384fe9c926759e9",
+    "35bee4b69f23403c91108a5e8156e1de",
+    "011defa79f7b4c8499ffc57261612c23",
+    "b200e861db3b4e47a2447725dcc05987",
+    "535985db90f942c688af016a09ab2796",
+    "c1740a52e1e14a94ba3fcd36b926a173",
+    "3fa8cc272383444e90fef2acb064f215",
+    "37fa608a1c5c476b81a87616b0720c5b",
+    "356ecc2c7f04484abd27ba49eff78fa6",
+    "444f5ff41aea4584b75836b96214bd94",
+    "7858fedec8304d09b513fc0fb19fb471",
+    "208353934762403fb95b58b40e9a9fe5",
+    "3b6618d4217f4095b165925d9e56c0e5",
+    "f0323a0eb58f43ed931ea2f1021a22fb",
+    "adcf6a2b0cc34d3780957a718020d164",
+    "720a987f504a469b8979a03378620669",
+    "ec19280e5914442d81712d584c6eece8",
+    "2617fad75bfa441184366b01a42c3103",
+    "bcfa568fc815473cbd9347fc4fe9dfb4",
+    "be0083e3945f45e3aae2dbfec60b29b8",
+    "990444e2366c45718682316ef6afd515",
+    "3871ff5fd36e4406bf97912bebf5ceed",
+    "b1537b9c82514a5aaf43d7bda08bc97f",
+    "12cbef091bb646b881d16a94d8e5552d",
+    "174720a128284c5a8dd2bed9302f43a1",
+    "a79069ab16bc46aab65490c59a357a80",
+    "a8515c9eadcc4c96a515ccb1f412b7ee",
+    "a3d83cd78c2f407e9736b9fe94b88832",
+    "5080c0b3f966477abba27bd1b77f4a73",
+    "9b0ef91dc0c643b1a0fab5c1954a1499",
+    "ecf5f0877893472098e9355f22f3f7f8",
+    "cf07521d27af4b3eaafbc06e0a5f78e2",
+    "762a17e5dc0a46f48862f658a3d452a6",
+    "1103d990e735402b8563942c945af9c4",
+    "ddbcac9690654194b847df107c1b3533",
+    "fce5e0c99fb34469b7690a4ef25076a5",
+    "2db31fa524d8435185a98980efbceee2",
+    "a167cf5b44034c6485b9e876ace7e588",
+    "68fd331e2e8b48e495a0254d05a3b5a8",
+    "ddc424e5e78f4e438d30e4c258b22351",
+    "ed30a4f359c3466db9043b76301c236e",
+    "627e67e808404399b63ed54f8855e377",
+    "f2bd3e8e3f0d4e91b363104470580228",
+    "793bba81019c4183952f996b7cd8c91b",
+    "6288dc48cba54185957ede44fee3d2a9",
+    "ee1ece6120ee48378f9aaee9aed01cdd",
+    "5fa59baa4dcc48769e7efd46820b1b06",
+    "ac51db1e5e8d485b91a2e8fb6be5129e",
+    "12ec3595091442978e33cc88c157e7d8",
+    "e5ce90e97ed547298b4b102906f2145f",
+    "f2d57f8b2a9a40e6928fc5578b6ce6a3",
+    "2860d33ee7c645d094b4766fbc8c0f99",
+    "313ebc0bebe6492b856f57977b99e879",
+    "fea1bf044df747c9b565c8003c4e4278",
+    "3b59b2a0db3a4f0986ba0f2957ddf14f",
+    "14fbc264b84e43ec88006b8548c6b82d",
+    "3b99f3ee491c40fda26de381d0e545a7",
+    "bc47e85d2fed4684a6cb72aaff4f2c88",
+    "c4561a4e5fc840988b8274cc3ab4bab0",
+    "837ea592719c40a090b2a6aa9e4418aa"
+  ],
+  "code": "193246fd5fcc3ba9ddcbc5d6110c6f2bd561d067061800d099ca1f48603f2b8c",
+  "config": {
+    "length": 20,
+    "derived": false,
+    "phase": false
+  }
+}
